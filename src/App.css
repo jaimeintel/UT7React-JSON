@@ -1,0 +1,11 @@
+.cajaMensaje {
+  padding: 10px 20px;
+  background-color: orange;
+  border-radius: 5px;
+  border: 2px solid black;
+}
+.general {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

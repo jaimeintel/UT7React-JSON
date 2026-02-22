@@ -1,0 +1,30 @@
+[
+  {
+    "usuario": "¿Qué método de transporte?",
+    "chatbot": "Elige tu preferido: Avión, Tren, Coche o Barco."
+  },
+  {
+    "usuario": "¿Qué destino prefieres?",
+    "chatbot": "Tengo opciones increíbles en Playa, Mar o Montaña."
+  },
+  {
+    "usuario": "¿Cuántas personas viajan?",
+    "chatbot": "Dime el número: Solo, Pareja, Familia o Grupo."
+  },
+  {
+    "usuario": "¿Qué tipo de alojamiento buscas?",
+    "chatbot": "Tengo disponibles: Hotel, Hostal, Apartamento o Camping."
+  },
+  {
+    "usuario": "¿Cuál es tu presupuesto?",
+    "chatbot": "Elige tu rango: Low Cost, Medio o Lujo."
+  },
+  {
+    "usuario": "¿En qué época viajarás?",
+    "chatbot": "Selecciona temporada: Primavera, Verano, Otoño e Invierno."
+  },
+  {
+    "usuario": "¿Qué actividades te gustan?",
+    "chatbot": "Dime tu plan: Relax, Aventura, Cultura o Gastronomía."
+  }
+]
